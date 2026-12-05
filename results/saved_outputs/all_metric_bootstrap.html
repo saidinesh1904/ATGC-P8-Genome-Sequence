@@ -1,0 +1,271 @@
+<div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>comparison</th>
+      <th>metric</th>
+      <th>scope</th>
+      <th>difference</th>
+      <th>lo</th>
+      <th>hi</th>
+      <th>patients</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>Focal-MIL minus ATGC-seq</td>
+      <td>accuracy</td>
+      <td>Matched full reference patient set</td>
+      <td>-0.038944</td>
+      <td>-0.049907</td>
+      <td>-0.028195</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>Focal-MIL minus ATGC-seq</td>
+      <td>balanced_accuracy</td>
+      <td>Matched full reference patient set</td>
+      <td>-0.060646</td>
+      <td>-0.074611</td>
+      <td>-0.047461</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>Focal-MIL minus ATGC-seq</td>
+      <td>macro_f1</td>
+      <td>Matched full reference patient set</td>
+      <td>-0.047462</td>
+      <td>-0.059506</td>
+      <td>-0.035790</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>Focal-MIL minus ATGC-gene</td>
+      <td>accuracy</td>
+      <td>Matched full reference patient set</td>
+      <td>0.233986</td>
+      <td>0.223133</td>
+      <td>0.245052</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>Focal-MIL minus ATGC-gene</td>
+      <td>balanced_accuracy</td>
+      <td>Matched full reference patient set</td>
+      <td>0.240378</td>
+      <td>0.228183</td>
+      <td>0.252815</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>Focal-MIL minus ATGC-gene</td>
+      <td>macro_f1</td>
+      <td>Matched full reference patient set</td>
+      <td>0.251854</td>
+      <td>0.240356</td>
+      <td>0.263000</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>6</th>
+      <td>Focal-MIL minus Combined-MIL</td>
+      <td>accuracy</td>
+      <td>Matched full reference patient set</td>
+      <td>0.029368</td>
+      <td>0.017554</td>
+      <td>0.040860</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>7</th>
+      <td>Focal-MIL minus Combined-MIL</td>
+      <td>balanced_accuracy</td>
+      <td>Matched full reference patient set</td>
+      <td>0.030791</td>
+      <td>0.018133</td>
+      <td>0.043965</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>8</th>
+      <td>Focal-MIL minus Combined-MIL</td>
+      <td>macro_f1</td>
+      <td>Matched full reference patient set</td>
+      <td>0.030099</td>
+      <td>0.018220</td>
+      <td>0.042126</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>9</th>
+      <td>Focal-MIL minus Seq-sum</td>
+      <td>accuracy</td>
+      <td>Matched full reference patient set</td>
+      <td>-0.083422</td>
+      <td>-0.094382</td>
+      <td>-0.072672</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>10</th>
+      <td>Focal-MIL minus Seq-sum</td>
+      <td>balanced_accuracy</td>
+      <td>Matched full reference patient set</td>
+      <td>-0.105849</td>
+      <td>-0.118467</td>
+      <td>-0.092607</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>11</th>
+      <td>Focal-MIL minus Seq-sum</td>
+      <td>macro_f1</td>
+      <td>Matched full reference patient set</td>
+      <td>-0.088235</td>
+      <td>-0.099924</td>
+      <td>-0.076602</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>12</th>
+      <td>Combined-MIL minus ATGC-seq</td>
+      <td>accuracy</td>
+      <td>Matched full reference patient set</td>
+      <td>-0.068312</td>
+      <td>-0.080020</td>
+      <td>-0.056924</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>13</th>
+      <td>Combined-MIL minus ATGC-seq</td>
+      <td>balanced_accuracy</td>
+      <td>Matched full reference patient set</td>
+      <td>-0.091438</td>
+      <td>-0.105639</td>
+      <td>-0.078202</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>14</th>
+      <td>Combined-MIL minus ATGC-seq</td>
+      <td>macro_f1</td>
+      <td>Matched full reference patient set</td>
+      <td>-0.077560</td>
+      <td>-0.089677</td>
+      <td>-0.065919</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>15</th>
+      <td>ATGC-seq minus Seq-sum</td>
+      <td>accuracy</td>
+      <td>Matched full reference patient set</td>
+      <td>-0.044478</td>
+      <td>-0.053844</td>
+      <td>-0.035752</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>16</th>
+      <td>ATGC-seq minus Seq-sum</td>
+      <td>balanced_accuracy</td>
+      <td>Matched full reference patient set</td>
+      <td>-0.045202</td>
+      <td>-0.055943</td>
+      <td>-0.034372</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>17</th>
+      <td>ATGC-seq minus Seq-sum</td>
+      <td>macro_f1</td>
+      <td>Matched full reference patient set</td>
+      <td>-0.040773</td>
+      <td>-0.050499</td>
+      <td>-0.030549</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>18</th>
+      <td>Focal-MIL minus ATGC-seq-adaptive</td>
+      <td>accuracy</td>
+      <td>Matched full reference patient set</td>
+      <td>-0.050223</td>
+      <td>-0.061079</td>
+      <td>-0.039902</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>19</th>
+      <td>Focal-MIL minus ATGC-seq-adaptive</td>
+      <td>balanced_accuracy</td>
+      <td>Matched full reference patient set</td>
+      <td>-0.075639</td>
+      <td>-0.087803</td>
+      <td>-0.063196</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>20</th>
+      <td>Focal-MIL minus ATGC-seq-adaptive</td>
+      <td>macro_f1</td>
+      <td>Matched full reference patient set</td>
+      <td>-0.058169</td>
+      <td>-0.069800</td>
+      <td>-0.046903</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>21</th>
+      <td>ATGC-seq-adaptive minus ATGC-seq</td>
+      <td>accuracy</td>
+      <td>Matched full reference patient set</td>
+      <td>0.011279</td>
+      <td>0.002873</td>
+      <td>0.019794</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>22</th>
+      <td>ATGC-seq-adaptive minus ATGC-seq</td>
+      <td>balanced_accuracy</td>
+      <td>Matched full reference patient set</td>
+      <td>0.014993</td>
+      <td>0.004941</td>
+      <td>0.024631</td>
+      <td>9398</td>
+    </tr>
+    <tr>
+      <th>23</th>
+      <td>ATGC-seq-adaptive minus ATGC-seq</td>
+      <td>macro_f1</td>
+      <td>Matched full reference patient set</td>
+      <td>0.010708</td>
+      <td>0.001771</td>
+      <td>0.019949</td>
+      <td>9398</td>
+    </tr>
+  </tbody>
+</table>
+</div>

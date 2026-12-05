@@ -1,0 +1,125 @@
+Output 1
+<Figure size 1000x500 with 1 Axes>
+
+Output 2
+<Figure size 640x480 with 1 Axes>
+
+Output 3
+<Figure size 900x720 with 3 Axes>
+
+Output 4
+<Figure size 900x960 with 4 Axes>
+
+Output 5
+<Figure size 900x960 with 4 Axes>
+
+Output 6
+<Figure size 900x720 with 3 Axes>
+
+Output 7
+<Figure size 900x480 with 2 Axes>
+
+Output 8
+<Figure size 1000x500 with 1 Axes>
+
+Output 9
+<Figure size 640x480 with 1 Axes>
+
+Output 10
+<Figure size 900x720 with 3 Axes>
+
+Output 11
+<Figure size 900x1200 with 5 Axes>
+
+Output 12
+<Figure size 900x720 with 3 Axes>
+
+Output 13
+<Figure size 900x720 with 3 Axes>
+
+Output 14
+<Figure size 900x480 with 2 Axes>
+
+Output 15
+<Figure size 1000x500 with 1 Axes>
+
+Output 16
+<Figure size 640x480 with 1 Axes>
+
+Output 17
+<Figure size 900x480 with 2 Axes>
+
+Output 18
+<Figure size 900x1200 with 5 Axes>
+
+Output 19
+<Figure size 900x480 with 2 Axes>
+
+Output 20
+<Figure size 900x960 with 4 Axes>
+
+Output 21
+<Figure size 900x480 with 2 Axes>
+
+Output 22
+<Figure size 1000x500 with 1 Axes>
+
+Output 23
+<Figure size 640x480 with 1 Axes>
+
+Output 24
+<Figure size 900x1200 with 5 Axes>
+
+Output 25
+<Figure size 900x1440 with 6 Axes>
+
+Output 26
+<Figure size 900x480 with 2 Axes>
+
+Output 27
+<Figure size 900x480 with 2 Axes>
+
+Output 28
+<Figure size 900x720 with 3 Axes>
+
+Output 29
+<Figure size 1000x500 with 1 Axes>
+
+Output 30
+<Figure size 640x480 with 1 Axes>
+
+Output 31
+<Figure size 900x960 with 4 Axes>
+
+Output 32
+<Figure size 900x1440 with 6 Axes>
+
+Output 33
+<Figure size 900x720 with 3 Axes>
+
+Output 34
+<Figure size 900x960 with 4 Axes>
+
+Output 35
+<Figure size 900x960 with 4 Axes>
+
+Output 36
+<Figure size 1000x500 with 1 Axes>
+
+Output 37
+<Figure size 640x480 with 1 Axes>
+
+Output 38
+<Figure size 900x720 with 3 Axes>
+
+Output 39
+<Figure size 900x1440 with 6 Axes>
+
+Output 40
+<Figure size 900x480 with 2 Axes>
+
+Output 41
+<Figure size 900x960 with 4 Axes>
+
+Output 42
+<Figure size 900x720 with 3 Axes>

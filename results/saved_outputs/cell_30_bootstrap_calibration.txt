@@ -1,0 +1,114 @@
+Output 1
+Available models: ['ATGC-context', 'ATGC-gene', 'ATGC-position', 'ATGC-seq', 'ATGC-seq-adaptive', 'Combined-MIL', 'Focal-MIL', 'LR-count', 'LR-ctx', 'LR-gene', 'LR-pos', 'MLP-count', 'MLP-ctx', 'MLP-gene', 'MLP-pos', 'RF-count', 'RF-ctx', 'RF-gene', 'RF-pos', 'Seq-mean', 'Seq-sum']
+Bootstrap: Focal-MIL vs ATGC-seq
+Bootstrap: Focal-MIL vs ATGC-gene
+Bootstrap: Focal-MIL vs Combined-MIL
+Bootstrap: Focal-MIL vs Seq-sum
+Bootstrap: Combined-MIL vs ATGC-seq
+Skipping unavailable: Seq-single vs Seq-sum
+Bootstrap: ATGC-seq vs Seq-sum
+Bootstrap: Focal-MIL vs ATGC-seq-adaptive
+Bootstrap: ATGC-seq-adaptive vs ATGC-seq
+
+
+Output 2
+                           comparison             metric  \
+0            Focal-MIL minus ATGC-seq           accuracy   
+1            Focal-MIL minus ATGC-seq  balanced_accuracy   
+2            Focal-MIL minus ATGC-seq           macro_f1   
+3           Focal-MIL minus ATGC-gene           accuracy   
+4           Focal-MIL minus ATGC-gene  balanced_accuracy   
+5           Focal-MIL minus ATGC-gene           macro_f1   
+6        Focal-MIL minus Combined-MIL           accuracy   
+7        Focal-MIL minus Combined-MIL  balanced_accuracy   
+8        Focal-MIL minus Combined-MIL           macro_f1   
+9             Focal-MIL minus Seq-sum           accuracy   
+10            Focal-MIL minus Seq-sum  balanced_accuracy   
+11            Focal-MIL minus Seq-sum           macro_f1   
+12        Combined-MIL minus ATGC-seq           accuracy   
+13        Combined-MIL minus ATGC-seq  balanced_accuracy   
+14        Combined-MIL minus ATGC-seq           macro_f1   
+15             ATGC-seq minus Seq-sum           accuracy   
+16             ATGC-seq minus Seq-sum  balanced_accuracy   
+17             ATGC-seq minus Seq-sum           macro_f1   
+18  Focal-MIL minus ATGC-seq-adaptive           accuracy   
+19  Focal-MIL minus ATGC-seq-adaptive  balanced_accuracy   
+20  Focal-MIL minus ATGC-seq-adaptive           macro_f1   
+21   ATGC-seq-adaptive minus ATGC-seq           accuracy   
+22   ATGC-seq-adaptive minus ATGC-seq  balanced_accuracy   
+23   ATGC-seq-adaptive minus ATGC-seq           macro_f1   
+
+                                 scope  difference        lo        hi  \
+0   Matched full reference patient set   -0.038944 -0.049907 -0.028195   
+1   Matched full reference patient set   -0.060646 -0.074611 -0.047461   
+2   Matched full reference patient set   -0.047462 -0.059506 -0.035790   
+3   Matched full reference patient set    0.233986  0.223133  0.245052   
+4   Matched full reference patient set    0.240378  0.228183  0.252815   
+5   Matched full reference patient set    0.251854  0.240356  0.263000   
+6   Matched full reference patient set    0.029368  0.017554  0.040860   
+7   Matched full reference patient set    0.030791  0.018133  0.043965   
+8   Matched full reference patient set    0.030099  0.018220  0.042126   
+9   Matched full reference patient set   -0.083422 -0.094382 -0.072672   
+10  Matched full reference patient set   -0.105849 -0.118467 -0.092607   
+11  Matched full reference patient set   -0.088235 -0.099924 -0.076602   
+12  Matched full reference patient set   -0.068312 -0.080020 -0.056924   
+13  Matched full reference patient set   -0.091438 -0.105639 -0.078202   
+14  Matched full reference patient set   -0.077560 -0.089677 -0.065919   
+15  Matched full reference patient set   -0.044478 -0.053844 -0.035752   
+16  Matched full reference patient set   -0.045202 -0.055943 -0.034372   
+17  Matched full reference patient set   -0.040773 -0.050499 -0.030549   
+18  Matched full reference patient set   -0.050223 -0.061079 -0.039902   
+19  Matched full reference patient set   -0.075639 -0.087803 -0.063196   
+20  Matched full reference patient set   -0.058169 -0.069800 -0.046903   
+21  Matched full reference patient set    0.011279  0.002873  0.019794   
+22  Matched full reference patient set    0.014993  0.004941  0.024631   
+23  Matched full reference patient set    0.010708  0.001771  0.019949   
+
+    patients  
+0       9398  
+1       9398  
+2       9398  
+3       9398  
+4       9398  
+5       9398  
+6       9398  
+7       9398  
+8       9398  
+9       9398  
+10      9398  
+11      9398  
+12      9398  
+13      9398  
+14      9398  
+15      9398  
+16      9398  
+17      9398  
+18      9398  
+19      9398  
+20      9398  
+21      9398  
+22      9398  
+23      9398  
+
+Output 3
+<Figure size 1000x480 with 1 Axes>
+
+Output 4
+<Figure size 1000x480 with 1 Axes>
+
+Output 5
+<Figure size 1000x480 with 1 Axes>
+
+Output 6
+<Figure size 700x600 with 1 Axes>
+
+Output 7
+          model  brier_score
+0      ATGC-seq     0.045812
+1     ATGC-gene     0.050173
+2  Combined-MIL     0.047020
+3     Focal-MIL     0.046197
+4       Seq-sum     0.045723
+
+Output 8
+Bootstrap and calibration analysis completed.

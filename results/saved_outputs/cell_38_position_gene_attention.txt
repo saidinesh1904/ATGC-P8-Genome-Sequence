@@ -1,0 +1,8 @@
+Output 1
+<Figure size 1400x400 with 1 Axes>
+
+Output 2
+<Figure size 600x500 with 1 Axes>
+
+Output 3
+<Figure size 600x500 with 1 Axes>

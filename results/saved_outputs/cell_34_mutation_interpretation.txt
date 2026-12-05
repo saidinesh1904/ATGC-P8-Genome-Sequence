@@ -1,0 +1,29 @@
+Output 1
+<Figure size 1200x400 with 2 Axes>
+
+Output 2
+<Figure size 1300x600 with 4 Axes>
+
+Output 3
+<Figure size 1300x500 with 2 Axes>
+
+Output 4
+<Figure size 1400x600 with 2 Axes>
+
+Output 5
+<Figure size 640x480 with 1 Axes>
+
+Output 6
+<Figure size 700x500 with 1 Axes>
+
+Output 7
+<Figure size 1200x600 with 2 Axes>
+
+Output 8
+<Figure size 700x500 with 1 Axes>
+
+Output 9
+<Figure size 1200x600 with 2 Axes>
+
+Output 10
+<Figure size 1000x500 with 2 Axes>

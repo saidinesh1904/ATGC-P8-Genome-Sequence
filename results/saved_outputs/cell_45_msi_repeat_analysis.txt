@@ -1,0 +1,42 @@
+Output 1
+Using UCSC repeat file: data/hg19_simpleRepeat.txt.gz
+Processing MSI fold 0
+Fold 0 completed.
+Processing MSI fold 1
+Fold 1 completed.
+
+
+Output 2
+     patient_id  fold  PCR_MSI_H  simple_repeat  mutations  mean_attention  \
+0  TCGA-2H-A9GI     0          0          False        305        0.005989   
+1  TCGA-2H-A9GI     0          0           True          7        0.005817   
+2  TCGA-2H-A9GL     0          0          False        317        0.006034   
+3  TCGA-2H-A9GL     0          0           True         14        0.005903   
+4  TCGA-3M-AB46     0          0          False        222        0.006381   
+5  TCGA-3M-AB46     0          0           True          7        0.005868   
+6  TCGA-A5-A0G3     0          0          False         56        0.006037   
+7  TCGA-A5-A0G3     0          0           True          2        0.005771   
+8  TCGA-A5-A0R7     0          0          False         98        0.005960   
+9  TCGA-A5-A0R7     0          0           True          1        0.006041   
+
+   median_attention  
+0          0.005943  
+1          0.005785  
+2          0.005953  
+3          0.005979  
+4          0.005971  
+5          0.005905  
+6          0.005952  
+7          0.005771  
+8          0.005954  
+9          0.006041  
+
+Output 3
+<Figure size 800x500 with 1 Axes>
+
+Output 4
+Patients with both mutation groups: 383
+Mean within-patient repeat minus non-repeat attention: -5.7081635992769785e-06
+Repeat comparison uses patient-level summaries, not coverage-normalized mutation density.
+Track SHA256: a37171541f5cbfdbf1bb6565c612a8fb4abe850c78b826cb902914188aef7853
+Simple-repeat analysis completed.

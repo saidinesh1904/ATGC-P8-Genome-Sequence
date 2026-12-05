@@ -1,0 +1,72 @@
+Output 1
+MSI patients: 1025
+MSI class counts: Counter({0: 796, 1: 229})
+Reusing existing MSI bags: 1025
+MSI patients after extraction: 1025
+Class distribution: Counter({0: 796, 1: 229})
+Folds evaluated: 2
+Models: ['ATGC-seq', 'Hybrid-MIL']
+
+Starting MSI training
+Maximum epochs: 10
+Early stopping patience: 3
+seq/attention epoch 1: train 0.8768 validation 0.5662
+seq/attention epoch 2: train 0.6338 validation 0.3894
+seq/attention epoch 3: train 0.4340 validation 0.2313
+seq/attention epoch 4: train 0.3390 validation 0.2402
+seq/attention epoch 5: train 0.2790 validation 0.2817
+seq/attention epoch 6: train 0.2517 validation 0.1750
+seq/attention epoch 7: train 0.2827 validation 0.1781
+seq/attention epoch 8: train 0.2413 validation 0.2633
+seq/attention epoch 9: train 0.2479 validation 0.2031
+msi ATGC-seq fold 0 {'accuracy': 0.9268, 'balanced_accuracy': np.float64(0.9132), 'macro_f1': 0.8972, 'log_loss': 0.2706, 'roc_auc': np.float64(0.9396), 'average_precision': np.float64(0.6623)}
+seq/attention epoch 1: train 0.9089 validation 0.5665
+seq/attention epoch 2: train 0.6377 validation 0.4844
+seq/attention epoch 3: train 0.5255 validation 0.3762
+seq/attention epoch 4: train 0.3514 validation 0.1890
+seq/attention epoch 5: train 0.2778 validation 0.1723
+seq/attention epoch 6: train 0.2795 validation 0.2122
+seq/attention epoch 7: train 0.2857 validation 0.2601
+seq/attention epoch 8: train 0.2725 validation 0.2164
+msi ATGC-seq fold 1 {'accuracy': 0.9415, 'balanced_accuracy': np.float64(0.9468), 'macro_f1': 0.9206, 'log_loss': 0.2256, 'roc_auc': np.float64(0.9495), 'average_precision': np.float64(0.7024)}
+gated/hybrid epoch 1: train 0.7707 validation 0.5424
+gated/hybrid epoch 2: train 0.4162 validation 0.2006
+gated/hybrid epoch 3: train 0.3712 validation 0.2380
+gated/hybrid epoch 4: train 0.2776 validation 0.2799
+gated/hybrid epoch 5: train 0.3025 validation 0.2267
+msi Hybrid-MIL fold 0 {'accuracy': 0.878, 'balanced_accuracy': np.float64(0.7861), 'macro_f1': 0.8077, 'log_loss': 0.3141, 'roc_auc': np.float64(0.9396), 'average_precision': np.float64(0.6623)}
+gated/hybrid epoch 1: train 0.7862 validation 0.4495
+gated/hybrid epoch 2: train 0.4327 validation 0.3058
+gated/hybrid epoch 3: train 0.3459 validation 0.1932
+gated/hybrid epoch 4: train 0.2759 validation 0.2041
+gated/hybrid epoch 5: train 0.2672 validation 0.1883
+gated/hybrid epoch 6: train 0.2682 validation 0.2170
+gated/hybrid epoch 7: train 0.3037 validation 0.2358
+gated/hybrid epoch 8: train 0.2633 validation 0.1909
+msi Hybrid-MIL fold 1 {'accuracy': 0.9415, 'balanced_accuracy': np.float64(0.9545), 'macro_f1': 0.9217, 'log_loss': 0.2107, 'roc_auc': np.float64(0.9495), 'average_precision': np.float64(0.7024)}
+
+
+Output 2
+            accuracy           balanced_accuracy            macro_f1  \
+                mean       std              mean       std      mean   
+model                                                                  
+ATGC-seq    0.934146  0.010348          0.930004  0.023773  0.908944   
+Hybrid-MIL  0.909756  0.044841          0.870325  0.119097  0.864691   
+
+                       roc_auc           average_precision           log_loss  \
+                 std      mean       std              mean       std     mean   
+model                                                                           
+ATGC-seq    0.016548  0.944566  0.007047          0.682323  0.028335  0.24809   
+Hybrid-MIL  0.080618  0.944566  0.007047          0.682323  0.028335  0.26240   
+
+                      
+                 std  
+model                 
+ATGC-seq    0.031816  
+Hybrid-MIL  0.073133  
+
+Output 3
+
+MSI experiment completed.
+Total elapsed time: 2.34 minutes
+Original training configuration restored.

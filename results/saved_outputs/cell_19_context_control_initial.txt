@@ -1,0 +1,8 @@
+Output 1
+Real-bag forward checks passed for all model variants
+
+
+Output 2: NameError: name 'finish' is not defined
+
+Output 3
+<Figure size 640x480 with 1 Axes>

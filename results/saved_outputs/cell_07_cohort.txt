@@ -1,0 +1,41 @@
+Output 1
+PUBLIC-MAF APPROXIMATION: coverage resource absent; no coverage filter applied
+Chunks: 5 retained mutations: 658037
+Chunks: 10 retained mutations: 1370247
+Chunks: 15 retained mutations: 2027139
+Chunks: 20 retained mutations: 2644639
+Chunks: 25 retained mutations: 3165989
+QC: {'candidate': 3224674, 'retained': 3165989, 'allele': 16, 'outside_cohort_or_sample_type': 58669, 'merged_snv_records': 24733}
+Actual matched patients: 9398 classes: 24 reference mismatch: 0.0
+
+
+Output 2
+            size  median    max
+tumor_type                     
+BLCA         410   245.5   5030
+BRCA        1020    57.5   7528
+CESC         289   157.0  20096
+COAD         383   178.0  13005
+ESCA         184   179.0   3140
+GBM          390    75.0  18120
+HNSC         507   146.0   4098
+KIRC         369    73.0    842
+KIRP         281    86.0    225
+LAML         140    17.5   1102
+LGG          510    38.5  15756
+LIHC         363   127.0   2065
+LUAD         515   258.0   2238
+LUSC         485   312.0   4085
+OV           409    98.0   1171
+PAAD         177    51.0  21488
+PCPG         179    13.0     46
+PRAD         495    37.0   9486
+SARC         236    68.0   3238
+SKCM         466   461.0  26889
+STAD         439   161.0   9404
+TGCT         129    22.0     77
+THCA         492    13.0    116
+UCEC         530   117.0  39639
+
+Output 3
+<Figure size 1300x400 with 2 Axes>

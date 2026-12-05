@@ -1,0 +1,5 @@
+Output 1
+<Figure size 800x600 with 1 Axes>
+
+Output 2
+MANTIS comparison unavailable: supply verified patient-level score file and manifest.

@@ -1,0 +1,17 @@
+Output 1
+RUN_EXTERNAL: True
+Variants file available: False
+Manifest file available: False
+
+Available data files:
+simpleRepeat.txt.gz
+TCGA-CDR-SupplementalTableS1.xlsx
+msi_clinical_sources
+hg19_simpleRepeat.txt.gz
+msi_labels.tsv
+msi_manifest.json
+hg19.fa
+mc3.v0.2.8.PUBLIC.maf.gz
+atgc_bags_9f5734b3c05702f9.joblib
+hg19.fa.gz
+hg19.fa.fai

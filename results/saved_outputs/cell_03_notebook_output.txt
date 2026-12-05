@@ -1,0 +1,3 @@
+Output 1
+Note: you may need to restart the kernel to use updated packages.
+Device: cuda | Full protocol: True | PyTorch: 2.11.0+cu130

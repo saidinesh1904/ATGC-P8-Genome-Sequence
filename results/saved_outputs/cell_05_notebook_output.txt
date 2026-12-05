@@ -1,0 +1,35 @@
+Output 1
+CDR: 11160 patients; 33 types
+Paper cohort candidate counts:
+
+
+Output 2
+tumor_type
+BRCA    1097
+GBM      596
+OV       587
+UCEC     548
+KIRC     537
+HNSC     528
+LUAD     522
+LGG      515
+THCA     507
+LUSC     504
+PRAD     500
+SKCM     470
+COAD     459
+STAD     443
+BLCA     412
+LIHC     377
+CESC     307
+KIRP     291
+SARC     261
+LAML     200
+ESCA     185
+PAAD     185
+PCPG     179
+TGCT     134
+Name: count, dtype: int64
+
+Output 3
+966

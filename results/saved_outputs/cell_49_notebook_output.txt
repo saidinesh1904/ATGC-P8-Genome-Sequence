@@ -1,0 +1,2 @@
+Output 1
+dbGENVOC NOT RUN: export real patient-level somatic variants from assigned portal and supply manifest.
